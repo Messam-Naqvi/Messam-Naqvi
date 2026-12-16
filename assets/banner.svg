@@ -12,8 +12,8 @@
   /* when the image is rendered small (phones) drop the diagram and enlarge the text */
   @media (max-width: 640px) {
     .diagram, .sub { display: none; }
-    .eyebrow { font-size: 30px; }
-    .name { font-size: 104px; }
+    .eyebrow { font-size: 28px; }
+    .name { font-size: 94px; }
     .tag { font-size: 40px; }
   }
 </style>
