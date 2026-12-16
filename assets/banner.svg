@@ -9,19 +9,26 @@
   .mono { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
   @keyframes drift { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
   .float { animation: drift 6s ease-in-out infinite; }
+  /* when the image is rendered small (phones) drop the diagram and enlarge the text */
+  @media (max-width: 640px) {
+    .diagram, .sub { display: none; }
+    .eyebrow { font-size: 30px; }
+    .name { font-size: 104px; }
+    .tag { font-size: 40px; }
+  }
 </style>
 <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
 <rect width="1200" height="300" rx="14" fill="url(#dots)"/>
 <rect x="0" y="0" width="6" height="300" rx="3" fill="url(#acc)"/>
 
-<text x="56" y="92" font-size="20" fill="#5EEAD4" class="mono" letter-spacing="1.5">AI ENGINEER</text>
-<text x="56" y="160" font-size="64" font-weight="700" fill="#E6EDF3">Messam Naqvi</text>
-<text x="56" y="204" font-size="24" fill="#8B9BB4">Responsible AI engineering: agents, LLMs and the</text>
-<text x="56" y="236" font-size="24" fill="#8B9BB4">controls that keep them auditable.</text>
-<text x="56" y="272" font-size="16" fill="#A78BFA" class="mono">BS CS, UET Lahore  /  MS AI, LUMS</text>
+<text x="56" y="92" font-size="20" fill="#5EEAD4" class="mono eyebrow" letter-spacing="1.5">AI ENGINEER</text>
+<text x="56" y="170" font-size="64" font-weight="700" fill="#E6EDF3" class="name">Messam Naqvi</text>
+<text x="56" y="214" font-size="24" fill="#8B9BB4" class="tag">Responsible AI engineering</text>
+<text x="56" y="246" font-size="24" fill="#8B9BB4" class="sub">Agents, LLMs and the controls that keep them auditable.</text>
+<text x="56" y="280" font-size="16" fill="#A78BFA" class="mono sub">BS CS, UET Lahore  /  MS AI, LUMS</text>
 
 <!-- agent -> approval gate -> tool, with a pulse travelling along the path -->
-<g class="float" transform="translate(0,0)">
+<g class="float diagram" transform="translate(0,0)">
   <path id="route" d="M780 150 L930 150 L1080 150" stroke="#26334F" stroke-width="3" fill="none" stroke-dasharray="6 8">
     <animate attributeName="stroke-dashoffset" from="28" to="0" dur="2.4s" repeatCount="indefinite"/>
   </path>

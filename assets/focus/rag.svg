@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 52" width="156" height="52" role="img" aria-label="RAG">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#142039"/></linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/></pattern>
+</defs>
+<style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }</style>
+<rect x="0.5" y="0.5" width="155" height="51" rx="10" fill="url(#bg)" stroke="#26334F"/>
+<rect x="0.5" y="0.5" width="4" height="51" rx="2" fill="#A78BFA"/>
+<g transform="translate(15,14)" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l4 4v6"/><path d="M5 3v18h7"/><circle cx="16" cy="17" r="3.5"/><path d="M18.6 19.6L21 22"/></g>
+<text x="48" y="31" font-size="13.5" font-weight="600" fill="#E6EDF3">RAG</text>
+</svg>

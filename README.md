@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:messamnaqvi22@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-messamnaqvi22%40gmail.com-5EEAD4?style=for-the-badge&logo=gmail&logoColor=0B1220&labelColor=0B1220"></a>
-  <a href="https://github.com/Messam-Naqvi"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Messam--Naqvi-A78BFA?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=0B1220"></a>
+  <a href="mailto:messamnaqvi22@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-messamnaqvi22%40gmail.com-5EEAD4?style=flat-square&logo=gmail&logoColor=0B1220&labelColor=0B1220"></a>
+  <a href="https://github.com/Messam-Naqvi"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Messam--Naqvi-A78BFA?style=flat-square&logo=github&logoColor=A78BFA&labelColor=0B1220"></a>
 </p>
 
 I'm an AI engineer with a BS in Computer Science from **UET Lahore**, and I'm doing an MS in Artificial Intelligence at **LUMS**. My focus is Responsible AI Engineering: overseeing agents, governing how they use tools, assessing risk, keeping a human in the loop, and finding out how AI systems fail before they are deployed.
@@ -16,7 +16,15 @@ Most of my applied work is not public. What's below is coursework and earlier ap
 ## Areas of work
 
 <p align="center">
-  <img src="assets/focus.svg" alt="Responsible AI, AI Safety, Agentic AI, LLMs, RAG, LLMOps and MLOps, NLP, Multimodal AI, ML and DL" width="100%">
+  <img src="assets/focus/responsible-ai.svg" alt="Responsible AI" width="156">
+  <img src="assets/focus/ai-safety.svg" alt="AI Safety" width="156">
+  <img src="assets/focus/agentic-ai.svg" alt="Agentic AI" width="156">
+  <img src="assets/focus/llms.svg" alt="LLMs" width="156">
+  <img src="assets/focus/rag.svg" alt="RAG" width="156">
+  <img src="assets/focus/llmops-mlops.svg" alt="LLMOps and MLOps" width="156">
+  <img src="assets/focus/nlp.svg" alt="NLP" width="156">
+  <img src="assets/focus/multimodal-ai.svg" alt="Multimodal AI" width="156">
+  <img src="assets/focus/ml-dl.svg" alt="ML and DL" width="156">
 </p>
 
 I also care about evaluation, transparency and open-source AI. The tools I've used in the public projects below:
@@ -42,20 +50,14 @@ I also care about evaluation, transparency and open-source AI. The tools I've us
 
 ## Selected projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/deeplearningproject-11"><img src="assets/projects/aptos.svg" alt="Retinopathy grading: EfficientNetV2 with an ordinal head, validation QWK 0.92"></a></td>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/dl_ass3_25280095"><img src="assets/projects/bias.svg" alt="Dataset bias and small CNNs: 95.1% on the unbiased test set"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/Graph_Base_KNN_Extension"><img src="assets/projects/graphknn.svg" alt="Graph-based kNN: 7 of 9 test documents correct"></a></td>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/SnapQuiz_Ai"><img src="assets/projects/snapquiz.svg" alt="SnapQuiz: quizzes from text or a web page with NLTK rules"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/m"><img src="assets/projects/portfolio.svg" alt="Portfolio site with an owner-only admin area on Firebase"></a></td>
-    <td width="50%"><a href="https://github.com/Messam-Naqvi/25280095_DLASS2"><img src="assets/projects/mixer.svg" alt="Quick, Draw! classifier: MLP-Mixer style network, 295 thousand parameters"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Messam-Naqvi/deeplearningproject-11"><img src="assets/projects/aptos.svg" alt="Retinopathy grading: EfficientNetV2 with an ordinal head, validation QWK 0.92" width="420"></a>
+  <a href="https://github.com/Messam-Naqvi/dl_ass3_25280095"><img src="assets/projects/bias.svg" alt="Dataset bias and small CNNs: 95.1% on the unbiased test set" width="420"></a>
+  <a href="https://github.com/Messam-Naqvi/Graph_Base_KNN_Extension"><img src="assets/projects/graphknn.svg" alt="Graph-based kNN: 7 of 9 test documents correct" width="420"></a>
+  <a href="https://github.com/Messam-Naqvi/SnapQuiz_Ai"><img src="assets/projects/snapquiz.svg" alt="SnapQuiz: quizzes from text or a web page with NLTK rules" width="420"></a>
+  <a href="https://github.com/Messam-Naqvi/m"><img src="assets/projects/portfolio.svg" alt="Portfolio site with an owner-only admin area on Firebase" width="420"></a>
+  <a href="https://github.com/Messam-Naqvi/25280095_DLASS2"><img src="assets/projects/mixer.svg" alt="Quick, Draw! classifier: MLP-Mixer style network, 295 thousand parameters" width="420"></a>
+</p>
 
 The numbers on the cards are the ones printed in each project's saved outputs, and each repository explains what they measure and what they don't.
 
@@ -64,7 +66,7 @@ The numbers on the cards are the ones printed in each project's saved outputs, a
 ## GitHub at a glance
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Public repositories by primary language, and public contributions in the last 12 months" width="100%">
+  <img src="assets/stats.svg" alt="Public repositories by primary language, and public contributions in the last 12 months" width="560">
 </p>
 
 <details>
