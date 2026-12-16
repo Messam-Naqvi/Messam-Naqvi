@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Messam Naqvi, AI engineer focused on responsible AI engineering">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#142039"/></linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/></pattern>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  @keyframes drift { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+  .float { animation: drift 6s ease-in-out infinite; }
+</style>
+<rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="14" fill="url(#dots)"/>
+<rect x="0" y="0" width="6" height="300" rx="3" fill="url(#acc)"/>
+
+<text x="56" y="92" font-size="20" fill="#5EEAD4" class="mono" letter-spacing="1.5">AI ENGINEER</text>
+<text x="56" y="160" font-size="64" font-weight="700" fill="#E6EDF3">Messam Naqvi</text>
+<text x="56" y="204" font-size="24" fill="#8B9BB4">Responsible AI engineering: agents, LLMs and the</text>
+<text x="56" y="236" font-size="24" fill="#8B9BB4">controls that keep them auditable.</text>
+<text x="56" y="272" font-size="16" fill="#A78BFA" class="mono">BS CS, UET Lahore  /  MS AI, LUMS</text>
+
+<!-- agent -> approval gate -> tool, with a pulse travelling along the path -->
+<g class="float" transform="translate(0,0)">
+  <path id="route" d="M780 150 L930 150 L1080 150" stroke="#26334F" stroke-width="3" fill="none" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="6" fill="#5EEAD4"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#route"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0.2;1;0" keyTimes="0;0.1;0.45;0.5;0.55;1" dur="3.6s" repeatCount="indefinite"/></circle>
+
+  <g transform="translate(780,150)">
+    <circle r="30" fill="#0B1220" stroke="#5EEAD4" stroke-width="2"/>
+    <text y="5" text-anchor="middle" font-size="13" fill="#E6EDF3" class="mono">agent</text>
+  </g>
+
+  <g transform="translate(930,150)">
+    <circle r="40" fill="none" stroke="#FBBF24" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="40;50;40" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -30 L26 -18 V8 C26 24 12 32 0 38 C-12 32 -26 24 -26 8 V-18 Z" fill="#0B1220" stroke="#FBBF24" stroke-width="2"/>
+    <path d="M-10 2 L-3 9 L11 -7" fill="none" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="62" text-anchor="middle" font-size="13" fill="#FBBF24" class="mono">human approval</text>
+  </g>
+
+  <g transform="translate(1080,150)">
+    <rect x="-30" y="-30" width="60" height="60" rx="12" fill="#0B1220" stroke="#A78BFA" stroke-width="2"/>
+    <text y="5" text-anchor="middle" font-size="13" fill="#E6EDF3" class="mono">tool</text>
+  </g>
+</g>
+</svg>

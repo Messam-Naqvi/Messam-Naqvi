@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="Dataset bias and small CNNs: Colour-biased images: small CNNs under a parameter limit vs a frozen ResNet-18.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#142039"/></linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/></pattern>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; } .mono { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  @keyframes glow { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+  .glow { animation: glow 4s ease-in-out infinite; }
+</style>
+<rect x="1" y="1" width="558" height="208" rx="14" fill="url(#bg)" stroke="#26334F" stroke-width="2"/>
+<rect x="1" y="1" width="558" height="208" rx="14" fill="url(#dots)"/>
+<rect x="24" y="22" width="44" height="4" rx="2" fill="#A78BFA" class="glow"/>
+<text x="24" y="56" font-size="15" fill="#A78BFA" class="mono">Coursework / Deep learning</text>
+<text x="24" y="98" font-size="32" font-weight="700" fill="#E6EDF3">Dataset bias and small CNNs</text>
+<text x="24" y="132" font-size="18" fill="#8B9BB4">Colour-biased images: small CNNs under a</text>
+<text x="24" y="156" font-size="18" fill="#8B9BB4">parameter limit vs a frozen ResNet-18.</text>
+<line x1="24" y1="172" x2="536" y2="172" stroke="#26334F"/>
+<text x="24" y="198" font-size="22" font-weight="700" fill="#A78BFA">95.1%</text>
+<text x="103" y="198" font-size="15" fill="#8B9BB4">unbiased test accuracy</text>
+</svg>
