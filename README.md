@@ -55,7 +55,6 @@ I also care about evaluation, transparency and open-source AI. The tools I've us
   <a href="https://github.com/Messam-Naqvi/dl_ass3_25280095"><img src="assets/projects/bias.svg" alt="Dataset bias and small CNNs: 95.1% on the unbiased test set" width="420"></a>
   <a href="https://github.com/Messam-Naqvi/Graph_Base_KNN_Extension"><img src="assets/projects/graphknn.svg" alt="Graph-based kNN: 7 of 9 test documents correct" width="420"></a>
   <a href="https://github.com/Messam-Naqvi/SnapQuiz_Ai"><img src="assets/projects/snapquiz.svg" alt="SnapQuiz: quizzes from text or a web page with NLTK rules" width="420"></a>
-  <a href="https://github.com/Messam-Naqvi/m"><img src="assets/projects/portfolio.svg" alt="Portfolio site with an owner-only admin area on Firebase" width="420"></a>
   <a href="https://github.com/Messam-Naqvi/25280095_DLASS2"><img src="assets/projects/mixer.svg" alt="Quick, Draw! classifier: MLP-Mixer style network, 295 thousand parameters" width="420"></a>
 </p>
 
